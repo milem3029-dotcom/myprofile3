@@ -376,7 +376,7 @@ footer a:hover {
         display: block;
         background: none;
         border: none;
-        font-size: 30px;
+        font-size: 25px;
         cursor: pointer;
         color: white;
     }
@@ -386,11 +386,11 @@ footer a:hover {
         flex-direction: column;
         gap: 20px;
         position: absolute;
-        top: 70px;
-        right: 30px;
+        top: 75px;
+        right: 20px;
         background: #b4d9ec;
-        padding: 20px;
-        border-radius: 8px;
+        padding: 25px;
+        border-radius: 12px;
         width: 200px;
     }
 
@@ -401,7 +401,7 @@ footer a:hover {
     .home {
         flex-direction: column-reverse;
         text-align: center;
-        padding-top: 100px;
+        padding-top: 130px;
     }
 
     .home-conta ect {
@@ -409,11 +409,11 @@ footer a:hover {
     }
 
     .home-content h1 {
-        font-size: 40px;
+        font-size: 38px;
     }
 
     .home-content h2 {
-        font-size: 18px;
+        font-size: 23px;
     }
 
     .home-bottom {
@@ -425,8 +425,8 @@ footer a:hover {
     }
 
     .image-box {
-        width: 300px;
-        height: 350px;
+        width: 260px;
+        height: 300px;
     }
 
     .about-content {
@@ -444,12 +444,12 @@ footer a:hover {
     }
 
     .section-title h2 {
-        font-size: 30px;
+        font-size: 32px;
     }
 
     .footer {
         flex-direction: column;
         text-align: center;
-        gap: 10px;
+        gap: 15px;
     }
 }
